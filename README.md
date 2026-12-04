@@ -40,7 +40,7 @@ verified against same-day reporting (Reuters, AP, NASA, US Treasury,
 
 ## How it was made
 
-The three photographs on the page are original illustrations generated
+The three pictures on the page are original illustrations generated
 for this entry (a burning tanker in a rocky strait, a damaged Kyiv
 shopping centre in winter, a probe flying past Earth) — no news photos
 were copied. All text was rendered with real fonts (DejaVu) by a
@@ -55,6 +55,19 @@ this repo holds only the finished image and the program that writes it.
 randomness, no input — so repeated runs write byte-identical output. It
 self-checks the image before writing: valid PNG, at most 1 MiB, at most
 1024×1024 pixels, and prints the output's sha256.
+
+## Reproduce
+
+Run the program to write the image yourself and verify it matches the
+repo-held copy:
+
+```sh
+python3 main.py
+sha256sum /output/entry.png
+```
+
+Both runs write byte-identical output (the same sha256 as `entry.png`
+here). No network access is needed.
 
 ## License
 
